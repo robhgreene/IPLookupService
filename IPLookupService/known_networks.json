@@ -1,0 +1,29 @@
+{
+  "_comment": "Offline data for the IP Lookup microservice: well-known networks and a small watch list. Entries whose title says 'sample' are demo data, not real threat intelligence. risk_score runs from 0 (safe) to 100 (dangerous).",
+  "networks": [
+    {"network": "8.8.8.0/24", "kind": "known_good", "owner": "Google (Public DNS)", "location": "United States", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "This is Google's public DNS service, which millions of devices use to find websites. It's safe."},
+    {"network": "8.8.4.0/24", "kind": "known_good", "owner": "Google (Public DNS)", "location": "United States", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "This is Google's backup public DNS address. It's safe."},
+    {"network": "1.1.1.0/24", "kind": "known_good", "owner": "Cloudflare (1.1.1.1 DNS)", "location": "Global", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "This is Cloudflare's privacy-focused DNS service. It's safe."},
+    {"network": "1.0.0.0/24", "kind": "known_good", "owner": "Cloudflare (1.1.1.1 DNS)", "location": "Global", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "This is Cloudflare's backup DNS address. It's safe."},
+    {"network": "9.9.9.0/24", "kind": "known_good", "owner": "Quad9 (security DNS)", "location": "Switzerland", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "Quad9 is a non-profit DNS service that blocks known malicious websites. It's safe."},
+    {"network": "208.67.222.0/24", "kind": "known_good", "owner": "Cisco OpenDNS", "location": "United States", "risk_score": 5,
+     "title": "A well-known, trusted service", "explanation": "OpenDNS is a public DNS service run by Cisco. It's safe."},
+    {"network": "185.220.100.0/22", "kind": "watchlist", "owner": "Tor exit relays", "location": "Varies", "risk_score": 55,
+     "title": "Traffic from here is anonymous",
+     "explanation": "Many addresses in this range are Tor exit relays. Tor protects people's privacy, but it also lets attackers hide who they are. A login from here that you didn't make is a warning sign.",
+     "advice": ["If you didn't use Tor yourself, treat any login from this address as suspicious.", "Turn on two-step verification for the account involved."]},
+    {"network": "198.51.100.23/32", "kind": "watchlist", "owner": "Unknown", "location": "Unknown", "risk_score": 90,
+     "title": "Reported for repeated password guessing (sample entry)",
+     "explanation": "This address is on the watch list for trying many passwords on many accounts. (Sample data for the demo: 198.51.100.x is a range reserved for examples.)",
+     "advice": ["Change the password of any account this address tried to log in to.", "Turn on two-step verification.", "Block this address in your router if it keeps appearing."]},
+    {"network": "203.0.113.66/32", "kind": "watchlist", "owner": "Unknown hosting provider", "location": "Unknown", "risk_score": 75,
+     "title": "Linked to phishing websites (sample entry)",
+     "explanation": "This address has hosted fake login pages that steal passwords. (Sample data for the demo: 203.0.113.x is a range reserved for examples.)",
+     "advice": ["Don't enter passwords on any website at this address.", "If you already did, change that password now."]}
+  ]
+}
