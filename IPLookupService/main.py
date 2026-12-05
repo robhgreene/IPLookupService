@@ -1,4 +1,4 @@
-"""IP Lookup microservice (Big Pool microservice #1).
+"""IP Lookup microservice
 
 What it does
 ------------
